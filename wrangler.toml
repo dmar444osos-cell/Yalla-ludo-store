@@ -1,0 +1,20 @@
+name = "yalla-ludo-store"
+main = "src/worker.js"
+compatibility_date = "2026-12-04"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "yalla-ludo-store-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[vars]
+STORE_NAME = "شحن يلا لودو وهمي 💎"
+TELEGRAM_BOT_URL = "https://t.me/Yalla_Ludo1_bot"
+WORK_CHANNEL_URL = "https://t.me/Firemoon_Store"
+GUARANTEE_CHANNEL_URL = "https://t.me/Fe_X2"
